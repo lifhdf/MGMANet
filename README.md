@@ -33,6 +33,8 @@ MGMANet/
 ├── kernels/
 │   └── selective_scan/           # CUDA C++ extension for 2D Selective Scan (SS2D)
 ├── weights/                      # Pretrained checkpoints (hosted via GitHub Releases if >100 MB)
+├── results/
+│   └── MGMANet_IRDST/            # Stage 2 IRDST training log and TensorBoard curves
 ├── requirements.txt
 ├── setup.cfg
 ├── setup.py

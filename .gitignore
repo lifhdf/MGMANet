@@ -22,7 +22,11 @@ Thumbs.db
 # Datasets, checkpoints, logs, and outputs
 /datasets/
 /YOLOX_outputs/
-/results/
+/results/*
+!/results/MGMANet_IRDST/
+/results/MGMANet_IRDST/*
+!/results/MGMANet_IRDST/train_log.txt
+!/results/MGMANet_IRDST/tensorboard/
 /outputs/
 *.pth
 *.pt
