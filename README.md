@@ -144,15 +144,15 @@ CUDA_VISIBLE_DEVICES=0 python tools/vid_demo.py \
 
 ## Pretrained Weights
 
-Place pretrained checkpoints under `weights/`:
+Pretrained checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/lifhdf/MGMANet/releases/tag/v1.0.0). Download them and place them under `weights/`:
 
-| Stage | Dataset | Checkpoint File | Description |
-|---|---|---|---|
-| Stage 1 | IRDST | `weights/mgmanet_stage1_irdst_best_ckpt.pth` | Single-frame detector (`MDFI + MSHAF + CSCF`) |
-| Stage 2 | IRDST | `weights/mgmanet_stage2_irdst_best_ckpt.pth` | Full multi-frame `MGMANet` (`+ GSTA`) |
-| Stage 1 | ITSDT-15K | `weights/mgmanet_stage1_itsdt_best_ckpt.pth` | Single-frame detector (`MDFI + MSHAF + CSCF`) |
+| Stage | Dataset | Checkpoint File | Size | Download | Description |
+|---|---|---|---|---|---|
+| Stage 1 | IRDST | `weights/mgmanet_stage1_irdst_best_ckpt.pth` | 291.7 MB | [GitHub Release](https://github.com/lifhdf/MGMANet/releases/download/v1.0.0/mgmanet_stage1_irdst_best_ckpt.pth) | Single-frame detector (`MDFI + MSHAF + CSCF`) |
+| Stage 2 | IRDST | `weights/mgmanet_stage2_irdst_best_ckpt.pth` | 246.8 MB | [GitHub Release](https://github.com/lifhdf/MGMANet/releases/download/v1.0.0/mgmanet_stage2_irdst_best_ckpt.pth) | Full multi-frame `MGMANet` (`+ GSTA`, corresponds to `results/MGMANet_IRDST/best_ckpt.pth`) |
+| Stage 1 | ITSDT-15K | `weights/mgmanet_stage1_itsdt_best_ckpt.pth` | 291.7 MB | [GitHub Release](https://github.com/lifhdf/MGMANet/releases/download/v1.0.0/mgmanet_stage1_itsdt_best_ckpt.pth) | Single-frame detector (`MDFI + MSHAF + CSCF`) |
 
-> Note: Since each `.pth` checkpoint exceeds GitHub's 100 MB regular file limit, `*.pth` files are listed in `.gitignore` and should be uploaded as **GitHub Releases** assets (up to 2 GB per file) or via **Git LFS**.
+> Note: Since each `.pth` checkpoint exceeds GitHub's 100 MB regular file limit, `*.pth` files are listed in `.gitignore` and distributed via **GitHub Releases**. See [`weights/README.md`](weights/README.md) for SHA256 checksums.
 
 ## Acknowledgements
 
