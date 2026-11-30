@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.o
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Datasets, checkpoints, logs, and outputs
+/datasets/
+/YOLOX_outputs/
+/results/
+/outputs/
+*.pth
+*.pt
+*.log
+*.npy
+*.json
+!tools/yolo_repp_cfg.json
